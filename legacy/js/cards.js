@@ -1,4 +1,4 @@
-import { graphics } from "/TikzRepo/js/data.js";
+import { graphics } from "./data.js";
 
 const container = document.querySelector(".cardsContainer");
 
