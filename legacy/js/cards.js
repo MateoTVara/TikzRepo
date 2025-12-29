@@ -41,21 +41,21 @@ export function renderCards(selectedGraphics) {
     `;
 
     window.addEventListener("message", (event) => {
-  if (event.data?.type !== "tikz-ready") return;
+      if (event.data?.type !== "tikz-ready") return;
 
-  const iframe = document.querySelector(
-    `iframe[src*="id=${event.data.id}"]`
-  );
+      const iframe = document.querySelector(
+        `iframe[src*="id=${event.data.id}"]`
+      );
 
-  if (!iframe) return;
+      if (!iframe) return;
 
-  const card = iframe.closest(".iframeWrapper");
-  const loading = card.querySelector(".loading");
+      const card = iframe.closest(".iframeWrapper");
+      const loading = card.querySelector(".loading");
 
-  if (loading) {
-    loading.style.display = "none";
-  }
-});
+      if (loading) {
+        loading.style.display = "none";
+      }
+    });
 
     container.appendChild(a);
   });

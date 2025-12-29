@@ -1,0 +1,74 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background-color: rgb(241, 241, 241);
+  min-height: 100dvh;
+}
+
+
+
+.banner {
+  padding: 2rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  min-height: 40dvh;
+
+  & h1 {
+    font-size: 5.6rem;
+    margin: 1rem;
+    font-weight: 700;
+    font-family: "Fanwood Text", serif;
+  }
+}
+
+
+
+.explorer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 1rem;
+
+  & button {
+    border-radius: 16px;
+    padding: 4px 16px;
+    border: none;
+    background-color: #e0e0e0;
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+}
+
+
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 5%;
+  width: 95%;
+  max-width: 1200px;
+
+  & h3 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: #444;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.5px;
+  }
+}
+
+
+
+.cardsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: stretch;
+}
