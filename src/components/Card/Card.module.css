@@ -27,7 +27,7 @@
     position: absolute;
     top: 12px;
     right: 12px;
-    font-size: 1.2rem;
+    font-size: 12px;
     color: #555;
     opacity: 0;
     transition: opacity 0.2s ease;
@@ -63,7 +63,7 @@
   inset: 0;
   display: grid;
   place-items: center;
-  font-size: 1.4rem;
+  font-size: 20px;
   font-family: monospace;
   background: #111;
   color: #aaa;
@@ -73,21 +73,21 @@
 
 
 .cardContent {
-  padding: 1.2rem 1.4rem;
+  padding: 12px 16px;
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
+  gap: 8px;
   height: 100%;
 
   & h2 {
-    font-size: 1.5rem;
+    font-size: 14px;
     font-weight: 600;
     color: #222;
     margin: 0;
   }
 
   & p {
-    font-size: 1.3rem;
+    font-size: 13px;
     color: #666;
     line-height: 1.4;
     margin: 0;
@@ -97,6 +97,6 @@
 
 
 .author {
-  font-size: 1.2rem;
+  font-size: 14px;
   color: #999;
 }

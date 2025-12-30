@@ -4,8 +4,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 1rem 0;
-  font-size: 1.4rem;
+  padding: 16px 0;
+  font-size: 14px;
 
   & a {
     color: #1e90ff;

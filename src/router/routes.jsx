@@ -1,4 +1,5 @@
-import Homepage from "../pages/homepage/Homepage";
+import Homepage from "../pages/Homepage/Homepage";
+import Editor from "../pages/Editor/Editor";
 import App from "../App";
 
 const routes = [
@@ -7,6 +8,7 @@ const routes = [
     element: <App />,
     children: [
       { index: true, element: <Homepage /> },
+      { path: 'editor', element: <Editor /> }
     ],
   },
 ];

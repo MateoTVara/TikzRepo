@@ -1,8 +1,22 @@
 * {
-  font-size: 62.5%;
   font-family: 'Josefin Sans', sans-serif;
 }
 
 body, #root {
   min-height: 100dvh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+
+  & header:first-child,
+  & footer:last-child {
+    flex: 0 0 auto;
+  }
+
+  & main {
+    flex: 1 0 auto;
+    min-height: 0;
+  }
 }

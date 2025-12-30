@@ -1,0 +1,38 @@
+.main {
+  display: flex;
+  flex-direction: column;
+
+  /* height: 100%; */
+  padding: 8px;
+  gap: 8px;
+}
+
+
+
+.monacoEditor {
+  flex: 4 0 0;
+  min-height: 0;
+  font-size: 14px;
+}
+
+
+
+.renderBtn {
+  align-self: center;
+  justify-self: center;
+  font-size: 10px;
+  background-color: #3f3f3f;
+  color: white;
+  border-radius: 16px;
+  border: none;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+
+
+.iframeWrapper {
+  flex: 6 0 0;
+  min-height: 0;
+  border: 1px solid #ccc;
+}
